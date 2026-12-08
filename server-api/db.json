@@ -1,0 +1,40 @@
+{
+  "contacts": [
+    {
+      "id": "fzH0JVikPqU",
+      "name": "Maximum 123",
+      "email": "maximum@gmail.com"
+    },
+    {
+      "id": "9j_bKdVbxeM",
+      "name": "demo user 1",
+      "email": "demo1@gmail.com"
+    },
+    {
+      "id": "qsT0rzDS-zg",
+      "name": "DM",
+      "email": "dm@mail.com"
+    },
+    {
+      "id": "gz_OaVrmeHQ",
+      "name": "test",
+      "email": "test@gmail.com"
+    },
+    {
+      "id": "vXtic3Z-Fd8",
+      "name": "Mike John",
+      "email": "mike@outlook.com"
+    },
+    {
+      "id": "QqlUOQwERa8",
+      "name": "Just Check",
+      "email": "justcheck@yahoo.com"
+    },
+    {
+      "id": "LzOBsth1LyM",
+      "name": "Maxemum",
+      "email": "maxemum@gmail.com"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
