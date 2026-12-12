@@ -26,7 +26,7 @@ A Contact Management application built with React.js. Users can add, view, edit,
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/PatelMeet-31/react-contact-management
+   git clone https://github.com/PatelMeet-31/react-contact-management.git
    ```
 
 2. Navigate to the project directory:
