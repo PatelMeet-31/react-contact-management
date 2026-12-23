@@ -18,7 +18,6 @@ A Contact Management application built with React.js. Users can add, view, edit,
 <img width="1155" height="390" alt="image" src="https://github.com/user-attachments/assets/e7ec5a04-266d-433e-a878-573303cc2073" />
 
 
-
 ## Getting Started
 
 ### Prerequisites
