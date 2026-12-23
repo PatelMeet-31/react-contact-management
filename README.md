@@ -1,5 +1,3 @@
-<img width="1181" height="383" alt="image" src="https://github.com/user-attachments/assets/557e01bd-9770-4bad-8f14-4d00df2d556b" /># Contact Management App
-
 A Contact Management application built with React.js. Users can add, view, edit, delete, and search contacts. The application uses JSON Server as a backend to store and manage contact data.
 
 ## Features
